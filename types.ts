@@ -23,7 +23,7 @@ export interface Unit {
   name: string;
   address: string;
   phone: string;
-  whatsapp: string;
+  whatsapp: "5521999882029";
   whatsappDisplay: string;
   specialtyHighlight: string;
   mapUrl: string;

@@ -8,7 +8,7 @@ import { SPECIALTIES, DOCTORS, UNITS, DIFFERENTIALS, LOGO_URL, HERO_BANNER_URL }
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-
+  const LOGO_URL_local = "https://i.imgur.com/mGevGyl.jpeg";
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
@@ -27,7 +27,7 @@ const Navbar = () => {
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md py-3' : 'bg-transparent py-6'}`}>
       <div className="container mx-auto px-4 md:px-8 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <img src={LOGO_URL} alt="MeditagPlus Logo" className="w-10 h-10 object-contain" />
+          <img src={`#${LOGO_URL_local}`} alt="MeditagPlus Logo" className="w-10 h-10 object-contain" />
           <span className={`font-bold text-xl tracking-tight ${scrolled ? 'text-tealDark' : 'text-slate-800'}`}>MeditagPlus</span>
         </div>
 
@@ -86,7 +86,7 @@ const Hero = () => (
     <div className="absolute top-0 right-0 w-1/2 h-full bg-cyanLight/10 -skew-x-12 transform origin-top translate-x-1/4 -z-10" />
     <div className="absolute bottom-0 left-0 w-64 h-64 bg-turquoise/5 rounded-full blur-3xl -z-10" />
 
-    <div className="container mx-auto px-4 md:px-8 grid lg:grid-cols-2 gap-12 items-center">
+    <div className="container mx-auto px-4 md:px-8 grid md:grid-cols-2 gap-12 items-center">
       <motion.div
         initial={{ opacity: 0, x: -50 }}
         whileInView={{ opacity: 1, x: 0 }}
@@ -114,7 +114,7 @@ const Hero = () => (
       </motion.div>
 
       <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
+        initial={{ opacity: 0, scale: 0.8 }}
         whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
@@ -125,14 +125,14 @@ const Hero = () => (
           <div className="absolute inset-0 bg-gradient-to-t from-tealDark/10 to-transparent pointer-events-none" />
         </div>
         {/* Floating badge */}
-        <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl z-20 hidden xl:block border border-slate-100">
+        <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl z-20 hidden lg:block border border-slate-100">
           <div className="flex items-center gap-4">
             <div className="bg-green-100 p-3 rounded-2xl text-green-600">
               <ShieldCheck size={32} />
             </div>
             <div>
-              <p className="font-bold text-slate-900 text-lg">Cuidado Total</p>
-              <p className="text-slate-500 text-sm">Protocolos humanizados</p>
+              <p className="font-bold text-slate-900 text-lg">Cuidado Integral</p>
+              <p className="text-slate-500 text-sm">Protocolos de excelência</p>
             </div>
           </div>
         </div>
@@ -350,7 +350,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
         <div>
           <div className="flex items-center gap-3 mb-8">
-            <img src={LOGO_URL} alt="MeditagPlus Logo" className="w-12 h-12 object-contain brightness-0 invert" />
+            <img src="https://i.imgur.com/mGevGyl.jpeg" alt="MeditagPlus Logo" className="w-12 h-12 object-contain brightness-0 invert" />
             <span className="font-bold text-2xl">MeditagPlus</span>
           </div>
           <p className="text-slate-400 mb-8 leading-relaxed">

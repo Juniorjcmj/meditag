@@ -4,7 +4,7 @@ import { Eye, Scissors, Scale, Activity, Stethoscope, ShieldCheck, HeartPulse, M
 import { Specialty, Doctor, Unit } from './types';
 
 // The logo provided by the user
-export const LOGO_URL = "https://raw.githubusercontent.com/manucasara/meditag-assets/main/logo.png";
+export const LOGO_URL = "https://i.imgur.com/mGevGyl.jpeg";
 // The hero banner provided by the user
 export const HERO_BANNER_URL = "https://raw.githubusercontent.com/manucasara/meditag-assets/main/hero_banner.png";
 
